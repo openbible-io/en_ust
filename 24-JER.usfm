@@ -43775,8 +43775,7 @@
 \w cow|x-occurrence="1" x-occurrences="2"\w*\zaln-e\*,
 \q2 \zaln-s |x-strong="H7171" x-lemma="קֶרֶץ" x-morph="He,Ncmsa" x-occurrence="1" x-occurrences="1" x-content="קֶ֥רֶץ"\*\w but|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="m:H6828" x-lemma="צָפוֹן" x-morph="He,R:Ncfsa" x-occurrence="1" x-occurrences="1" x-content="מִ⁠צָּפ֖וֹן"\*\w the|x-occurrence="1" x-occurrences="2"\w*
-\w army|x-occurrence="1" x-occurrences="1"\w*
-\w of|x-occurrence="1" x-occurrences="1"\w*
+\w army|x-occurrence="1" x-occurrences="1"\w* {\w of|x-occurrence="1" x-occurrences="1"\w*
 \w a|x-occurrence="2" x-occurrences="4"\w*
 \w powerful|x-occurrence="1" x-occurrences="1"\w*
 \w king|x-occurrence="1" x-occurrences="1"\w*}
@@ -52674,7 +52673,8 @@
 \zaln-s |x-strong="H4428" x-lemma="מֶלֶךְ" x-morph="He,Ncmsc" x-occurrence="1" x-occurrences="1" x-content="מֶֽלֶךְ"\*\w King|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="H0894" x-lemma="בָּבֶל" x-morph="He,Np" x-occurrence="1" x-occurrences="1" x-content="בָּבֶל֙"\*\w Nebuchanezzar|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
 \zaln-s |x-strong="c:H0935" x-lemma="בּוֹא" x-morph="He,C:Vhw3ms:Sp3ms" x-occurrence="1" x-occurrences="1" x-content="וַ⁠יְבִאֵ֤⁠הוּ"\*\w brought|x-occurrence="1" x-occurrences="1"\w*
-\w him|x-occurrence="1" x-occurrences="2"\w*\zaln-e\*]\zaln-s |x-strong="H0894" x-lemma="בָּבֶל" x-morph="He,Np:Sd" x-occurrence="1" x-occurrences="1" x-content="בָּבֶ֔לָ⁠ה"\*\w to|x-occurrence="1" x-occurrences="1"\w*
+\w him|x-occurrence="1" x-occurrences="2"\w*\zaln-e\*
+\zaln-s |x-strong="H0894" x-lemma="בָּבֶל" x-morph="He,Np:Sd" x-occurrence="1" x-occurrences="1" x-content="בָּבֶ֔לָ⁠ה"\*\w to|x-occurrence="1" x-occurrences="1"\w*
 \w the|x-occurrence="2" x-occurrences="3"\w*
 \w city|x-occurrence="1" x-occurrences="1"\w*
 \w of|x-occurrence="1" x-occurrences="2"\w*
