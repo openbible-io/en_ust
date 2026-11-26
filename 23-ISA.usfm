@@ -2935,11 +2935,10 @@
 \w will|x-occurrence="2" x-occurrences="2"\w*
 \w shelter|x-occurrence="1" x-occurrences="1"\w*
 \w them|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*\zaln-e\*
-\zaln-s |x-strong="m:H2230" x-lemma="זֶרֶם" x-morph="He,R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="מִ⁠זֶּ֖רֶם"\*\w when|x-occurrence="1" x-occurrences="1"\w*
+\zaln-s |x-strong="m:H2230" x-lemma="זֶרֶם" x-morph="He,R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="מִ⁠זֶּ֖רֶם"\*\zaln-s |x-strong="c:m:H4306" x-lemma="מָטַר" x-morph="He,C:R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="וּ⁠מִ⁠מָּטָֽר"\*\w when|x-occurrence="1" x-occurrences="1"\w*
 \w there|x-occurrence="1" x-occurrences="1"\w*
-\w are|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="c:m:H4306" x-lemma="מָטַר" x-morph="He,C:R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="וּ⁠מִ⁠מָּטָֽר"\*\w rain|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*
-\zaln-s |x-strong="m:H2230" x-lemma="זֶרֶם" x-morph="He,R:Ncmsa" x-occurrence="1" x-occurrences="1" x-content="מִ⁠זֶּ֖רֶם"\*\w storms|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*.
+\w are|x-occurrence="1" x-occurrences="1"\w*
+\w rainstorms|x-occurrence="1" x-occurrences="1"\w*\zaln-e\*\zaln-e\*.
 
 \ts\*
 \c 5
