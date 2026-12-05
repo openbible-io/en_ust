@@ -633,7 +633,7 @@ def validate_usfm_formatting(
     prev_non_blank_line_num = 0
     current_chapter = 0
     current_verse = 0
-    # For the "\\b only between poetry lines" rule.
+    # For the "\\b after poetry, before poetry or \\m" rule.
     last_block = None  # most recent paragraph-level marker (or "c")
     pending_b: tuple[int, str | None] | None = None  # a \\b waiting for the next block
 
@@ -708,20 +708,21 @@ def validate_usfm_formatting(
                 ),
             )
 
-        # \\b is a stanza break: it may only stand between two poetry lines
-        # (\\q, \\q1-\\q4, \\qm, \\qr, \\qc). \\ts\\*, blank lines and verse text
-        # may come between. Not after prose, and not before \\p, \\m, \\c, a
-        # heading or an acrostic heading (\\qa).
+        # \\b is a stanza break: it must follow a poetry line
+        # (\\q, \\q1-\\q4, \\qm, \\qr, \\qc) and come before another poetry line
+        # or before \\m (prose resuming after the poetry). \\ts\\*, blank lines and
+        # verse text may come between. Not after prose, and not before \\p, \\c,
+        # a heading or an acrostic heading (\\qa).
         block = _block_marker(stripped)
         if pending_b is not None and block is not None:
-            if not _POETRY_MARKER_RE.match(block):
+            if not _POETRY_MARKER_RE.match(block) and block != "m":
                 b_line, b_ref = pending_b
                 errors.add(
                     rule=CHECK_USFM_FORMATTING,
                     file=file_name, line=b_line, ref=b_ref,
                     message=(
-                        f"\\b is followed by \\{block}, not a poetry line; \\b is only "
-                        "allowed between poetry lines (\\q#)."
+                        f"\\b is followed by \\{block}; after \\b only a poetry line "
+                        "(\\q#) or \\m is allowed."
                     ),
                 )
             pending_b = None
@@ -733,7 +734,7 @@ def validate_usfm_formatting(
                     message=(
                         "\\b does not follow a poetry line"
                         + (f" (it follows \\{last_block})" if last_block else "")
-                        + "; \\b is only allowed between poetry lines (\\q#)."
+                        + "; \\b must follow a poetry line (\\q#)."
                     ),
                 )
             else:
@@ -779,7 +780,7 @@ def validate_usfm_formatting(
         errors.add(
             rule=CHECK_USFM_FORMATTING,
             file=file_name, line=b_line, ref=b_ref,
-            message="\\b at the end of the book is not followed by a poetry line.",
+            message="\\b at the end of the book is not followed by a poetry line (\\q#) or \\m.",
         )
 
 
